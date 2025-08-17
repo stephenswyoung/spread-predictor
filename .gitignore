@@ -1,0 +1,6 @@
+.env
+.venv
+metrics.json
+nn_spread.pt
+scaler.joblib
+training_data.parquet
